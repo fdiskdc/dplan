@@ -1,0 +1,6 @@
+interface:
+  display_name: "DPLAN"
+  short_description: "Dual-plan handoff for research-code changes"
+  default_prompt: "Use $dplan to prepare an approval-gated change plan for <source-project>."
+policy:
+  allow_implicit_invocation: false

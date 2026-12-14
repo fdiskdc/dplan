@@ -1,0 +1,26 @@
+schema_version: 1
+status: draft
+selection:
+  result: none
+  authoritative_source: null
+  rationale: "No experiment is permitted unless the project explicitly defines one."
+runs: []
+
+# Populate runs only from project-defined experiment sources. The count is
+# deliberately unconstrained.
+#
+# runs:
+#   - id: "<stable project ID>"
+#     definition_source: "<path and key or line>"
+#     config: "<path>"
+#     cwd: "<path>"
+#     command: "<argv or shell command>"
+#     inputs: ["<path>"]
+#     outputs: ["<path>"]
+#     metrics: ["<metric>"]
+#     acceptance: "<observable pass condition>"
+#     environment: "<environment or checkpoint details>"
+#     tmux:
+#       session: "<existing-session-or-null>"
+#       window: "<new-window-name>"
+#     log: "<path>"
